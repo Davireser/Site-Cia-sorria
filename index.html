@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cia Sorria — Clínica Odontológica em Varginha e Região</title>
+  <meta name="description" content="Cia Sorria: especialistas em implantes dentários, prótese com carga imediata e estética dental em Varginha e região. Agende sua avaliação gratuita!" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header id="navbar" role="banner">
+    <a href="#" class="nav-logo" aria-label="Cia Sorria – página inicial">
+      <img src="img/logo.webp" alt="Logo Cia Sorria" />
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="Menu principal">
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#antes-depois">Antes e Depois</a></li>
+        <li><a href="#fotos">Fotos</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#unidades">Unidades</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero" aria-label="Banner principal">
+    <img class="hero-bg" src="img/banner.webp" alt="Clínica Cia Sorria" loading="eager" />
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <div class="hero-content">
+      <h1 class="hero-line1">A clínica especialista em</h1>
+      <p class="hero-line2">implantes em Varginha e região.</p>
+      <a id="cta-hero" class="btn-cta" href="https://wa.me/553531131408" target="_blank" rel="noopener noreferrer" aria-label="Agendar avaliação gratuita via WhatsApp">
+        <svg class="whatsapp-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M16 2.667C8.636 2.667 2.667 8.636 2.667 16c0 2.355.627 4.563 1.72 6.47L2.667 29.333l7.09-1.693A13.253 13.253 0 0016 29.333c7.364 0 13.333-5.969 13.333-13.333C29.333 8.636 23.364 2.667 16 2.667z" fill="#111"/>
+          <path d="M22.4 19.573c-.32-.16-1.893-.933-2.187-1.04-.293-.107-.507-.16-.72.16-.213.32-.827 1.04-.987 1.227-.16.186-.32.213-.64.053-.32-.16-1.347-.497-2.566-1.587-.948-.848-1.587-1.893-1.774-2.213-.186-.32-.02-.493.14-.653.143-.143.32-.373.48-.56.16-.187.213-.32.32-.533.107-.213.053-.4-.027-.56-.08-.16-.72-1.733-.987-2.373-.26-.627-.52-.533-.72-.547-.186-.013-.4-.013-.613-.013-.213 0-.56.08-.853.4-.293.32-1.12 1.093-1.12 2.667 0 1.573 1.147 3.093 1.307 3.307.16.213 2.253 3.44 5.467 4.827.763.333 1.36.533 1.827.68.767.24 1.467.207 2.013.127.613-.093 1.893-.773 2.16-1.52.267-.747.267-1.387.187-1.52-.08-.133-.293-.213-.613-.373z" fill="#fff"/>
+        </svg>
+        Agendar sua avaliação Gratuita
+      </a>
+    </div>
+    <div class="hero-counter" aria-label="Sorrisos transformados">
+      <div class="hero-counter-number" id="heroCounterNumber">2</div>
+      <div class="hero-counter-label">Sorrisos Transformados</div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section id="servicos" aria-labelledby="servicos-titulo">
+    <h2 class="servicos-titulo" id="servicos-titulo">Nossa maneira de fazer você <span>Sorrir Novamente :</span></h2>
+    <div class="servicos-grid">
+      <article class="servico-card" data-aos="fade-up" data-aos-delay="0">
+        <img src="img/iconetrat1.webp" alt="Ícone Implantes Dentários" />
+        <h3>Implantes Dentários</h3>
+        <p>Especialistas em implantes dentários para transformar sua saúde bucal. Procedimentos modernos e seguros para pacientes que buscam excelência.</p>
+      </article>
+      <article class="servico-card" data-aos="fade-up" data-aos-delay="150">
+        <img src="img/iconetrat2.webp" alt="Ícone Prótese com Carga Imediata" />
+        <h3>Prótese com Carga Imediata</h3>
+        <p>A tecnologia de carga imediata da Cia Sorria em Varginha unindo precisão e agilidade para você voltar a comer o que ama com total segurança.</p>
+      </article>
+      <article class="servico-card" data-aos="fade-up" data-aos-delay="300">
+        <img src="img/iconetrat3.webp" alt="Ícone Lentes de Contato e Estética" />
+        <h3>Lentes de Contato e Estética</h3>
+        <p>Excelência em clareamento e estética dental no Sul de Minas, dedicada a realizar sua melhor versão com precisão e cuidado.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre" aria-labelledby="sobre-titulo">
+    <div class="sobre-inner">
+      <div class="sobre-texto" data-aos="fade-right">
+        <h2 class="sobre-titulo-principal" id="sobre-titulo">Referência em implantes em Varginha e região:</h2>
+        <p class="sobre-subtitulo">Descubra a Cia Sorria</p>
+        <p class="sobre-nome">DR. MATHEUS PORTO</p>
+        <hr class="sobre-divisor" aria-hidden="true" />
+        <p>Na Cia Sorria, acreditamos que um sorriso saudável vai além da estética. Localizada estrategicamente no coração de Varginha, nossa clínica oferece o que há de mais moderno em odontologia digital e implantes. Unimos o nosso profissionalismo a um atendimento humano e acolhedor, criando uma experiência segura para quem busca transformar sua qualidade de vida.</p>
+        <a id="cta-sobre" class="btn-cta" href="https://wa.me/553531131408" target="_blank" rel="noopener noreferrer" aria-label="Agendar avaliação gratuita via WhatsApp" style="opacity:1;animation:none">
+          <svg class="whatsapp-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M16 2.667C8.636 2.667 2.667 8.636 2.667 16c0 2.355.627 4.563 1.72 6.47L2.667 29.333l7.09-1.693A13.253 13.253 0 0016 29.333c7.364 0 13.333-5.969 13.333-13.333C29.333 8.636 23.364 2.667 16 2.667z" fill="#111"/>
+            <path d="M22.4 19.573c-.32-.16-1.893-.933-2.187-1.04-.293-.107-.507-.16-.72.16-.213.32-.827 1.04-.987 1.227-.16.186-.32.213-.64.053-.32-.16-1.347-.497-2.566-1.587-.948-.848-1.587-1.893-1.774-2.213-.186-.32-.02-.493.14-.653.143-.143.32-.373.48-.56.16-.187.213-.32.32-.533.107-.213.053-.4-.027-.56-.08-.16-.72-1.733-.987-2.373-.26-.627-.52-.533-.72-.547-.186-.013-.4-.013-.613-.013-.213 0-.56.08-.853.4-.293.32-1.12 1.093-1.12 2.667 0 1.573 1.147 3.093 1.307 3.307.16.213 2.253 3.44 5.467 4.827.763.333 1.36.533 1.827.68.767.24 1.467.207 2.013.127.613-.093 1.893-.773 2.16-1.52.267-.747.267-1.387.187-1.52-.08-.133-.293-.213-.613-.373z" fill="#fff"/>
+          </svg>
+          Agendar sua avaliação Gratuita
+        </a>
+      </div>
+      <div class="sobre-foto-wrap" data-aos="fade-left">
+        <img src="img/doutor.webp" alt="Dr. Matheus Porto — Cia Sorria" />
+        <span class="sobre-tooltip" aria-hidden="true">Dr. Matheus Porto</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANTES E DEPOIS -->
+  <section id="antes-depois" aria-labelledby="antdep-titulo">
+    <div class="antdep-titulo-wrap" data-aos="fade-up">
+      <h2 class="antdep-titulo" id="antdep-titulo">Transformando <span class="dourado">Sorrisos</span>, Renovando Vidas</h2>
+    </div>
+    <p class="antdep-subtitulo" data-aos="fade-up" data-aos-delay="100">Conheça alguns dos casos de sucesso realizados em nossa clínica em Varginha.</p>
+    <div class="antdep-swiper-wrap" data-aos="fade-up" data-aos-delay="200">
+      <button class="antdep-btn-prev" id="antdepPrev" aria-label="Slide anterior">
+        <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6" /></svg>
+      </button>
+      <div class="swiper" id="swiper-antdep">
+        <div class="swiper-wrapper" id="antdep-wrapper"></div>
+        <div class="swiper-pagination"></div>
+      </div>
+      <button class="antdep-btn-next" id="antdepNext" aria-label="Próximo slide">
+        <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6" /></svg>
+      </button>
+    </div>
+  </section>
+
+  <!-- ESTRUTURA DE PONTA -->
+  <section id="fotos" aria-labelledby="estrutura-titulo">
+    <div class="estrutura-header" data-aos="fade-up">
+      <h2 class="estrutura-titulo" id="estrutura-titulo"><span class="azul">Estrutura de </span><span class="branco">ponta</span></h2>
+      <p class="estrutura-subtitulo">Conheça a estrutura da nossa clínica odontológica em <span class="branco">Varginha e região</span>: conforto e tecnologia em um só lugar.</p>
+      <hr class="estrutura-divisor" aria-hidden="true" />
+    </div>
+    <div class="estrutura-grid" id="estrutura-grid" data-aos="fade-up" data-aos-delay="150"></div>
+</section>
+
+  <!-- NOSSAS UNIDADES -->
+  <section id="unidades" aria-labelledby="unidades-titulo">
+    <h2 class="unidades-titulo" id="unidades-titulo">Nossas unidades :</h2>
+    <div class="unidade-card">
+      <div class="unidade-info">
+        <h3 class="unidade-nome">Unidade em Varginha</h3>
+        <div class="unidade-detalhe">
+          <span class="unidade-label">Endereço</span>
+          <span class="unidade-texto">Av. Rio Branco, 433 – Centro, Varginha – MG, 37002-013</span>
+        </div>
+        <div class="unidade-detalhe">
+          <span class="unidade-label">Horário</span>
+          <span class="unidade-texto">Segunda – Sexta | 08h às 19h</span>
+        </div>
+        <div class="unidade-detalhe">
+          <span class="unidade-label">Contato</span>
+          <span class="unidade-texto">(35) 3113-1408</span>
+        </div>
+      </div>
+      <div class="unidade-mapa">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3774.5381948657653!2d-45.4629446!3d-21.9246229!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94wc85d95f6c1d5d%3A0x6a74d69d4f4f4c4a!2sAv.+Rio+Branco+433+Varginha+MG!5e0!3m2!1spt-BR!2sbr!4v1" frameborder="0" style="border:0" allowfullscreen></iframe>
+      </div>
+    </div>
+    <div class="unidade-card inverse">
+      <div class="unidade-mapa">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3773.9250362338686!2d-45.50969819999999!3d-21.926534299999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ca83edffbad157%3A0xc4bf48150cfbde6e!2sR+Nossa+Sra+D+Ajuda+Tr%C3%AAs+Pontas+MG!5e1" frameborder="0" style="border:0" allowfullscreen loading="lazy"></iframe>
+      </div>
+      <div class="unidade-info">
+        <h3 class="unidade-nome">Unidade em Três Pontas</h3>
+        <div class="unidade-detalhe">
+          <span class="unidade-label">Endereço</span>
+          <span class="unidade-texto">Rua Nossa Senhora d'Ajuda – Centro, Três Pontas – MG, 37190-971</span>
+        </div>
+        <div class="unidade-detalhe">
+          <span class="unidade-label">Horário</span>
+          <span class="unidade-texto">Segunda – Sexta | 08h às 19h / Sábado | 07h às 12h</span>
+        </div>
+        <div class="unidade-detalhe">
+          <span class="unidade-label">Contato</span>
+          <span class="unidade-texto">(35) 99740-0017</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section id="depoimentos" aria-labelledby="depoimentos-titulo">
+    <h2 class="depoimentos-titulo" id="depoimentos-titulo">Depoimentos</h2>
+    <hr class="depoimentos-divisor" />
+    <div class="depoimentos-swiper">
+      <button class="depoimentos-btn-prev" aria-label="Depoimento anterior">
+        <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <div class="swiper" id="swiper-depoimentos">
+        <div class="swiper-wrapper" id="depoimentos-wrapper"></div>
+        <div class="swiper-pagination"></div>
+      </div>
+      <button class="depoimentos-btn-next" aria-label="Próximo depoimento">
+        <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <img src="img/logo.webp" alt="Logo Cia Sorria" class="footer-logo" />
+        <p class="footer-tagline">Clínica e Instituto Cia Sorria Odontologia.<br />Transformando sonhos em sorrisos!</p>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-titulo">Contato</h4>
+        <p class="footer-contato">📍 Av. Rio Branco, 433 – Centro, Varginha – MG, 37002-013</p>
+        <p class="footer-contato">📞 (35) 3113-1408</p>
+        <p class="footer-contato">Seg – Sex | 8:00 às 19:00</p>
+        <p class="footer-contato">Sáb | 8:00 às 13:00</p>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-titulo">Redes Sociais</h4>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook" class="social-link">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram" class="social-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" aria-label="YouTube" class="social-link">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="#fff"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© Todos os direitos reservados à Cia Sorria. Feito por <strong>Draft</strong>.</p>
+    </div>
+  </footer>
+
+  <!-- BOTÃO WHATSAPP FLUTUANTE -->
+  <a href="https://wa.me/553531131408" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp">
+    <svg style="width:48px !important; height:48px !important; min-width:48px; min-height:48px;" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M16.004 2.667C8.636 2.667 2.667 8.636 2.667 16c0 2.358.627 4.569 1.72 6.478L2.667 29.333l7.09-1.693A13.276 13.276 0 0016 29.333c7.364 0 13.333-5.969 13.333-13.333C29.333 8.636 23.368 2.667 16.004 2.667z" fill="#25D366"/>
+      <path d="M22.4 19.587c-.32-.16-1.893-.933-2.187-1.04-.293-.107-.507-.16-.72.16-.213.32-.827 1.04-.987 1.227-.16.186-.32.213-.64.053-.32-.16-1.347-.497-2.566-1.587-.948-.848-1.587-1.893-1.774-2.213-.186-.32-.02-.493.14-.653.143-.143.32-.373.48-.56.16-.187.213-.32.32-.533.107-.213.053-.4-.027-.56-.08-.16-.72-1.733-.987-2.373-.26-.627-.52-.533-.72-.547-.186-.013-.4-.013-.613-.013-.213 0-.56.08-.853.4-.293.32-1.12 1.093-1.12 2.667 0 1.573 1.147 3.093 1.307 3.307.16.213 2.253 3.44 5.467 4.827.763.333 1.36.533 1.827.68.767.24 1.467.207 2.013.127.613-.093 1.893-.773 2.16-1.52.267-.747.267-1.387.187-1.52-.08-.133-.293-.213-.613-.373z" fill="#FFF"/>
+    </svg>
+  </a>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button class="lightbox-close" aria-label="Fechar">&times;</button>
+    <button class="lightbox-prev" aria-label="Imagem anterior">
+      <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+    </button>
+    <button class="lightbox-next" aria-label="Próxima imagem">
+      <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+    </button>
+    <img class="lightbox-img" src="" alt="Imagem ampliada">
+  </div>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="script.js"></script>
+  <script>
+    document.querySelectorAll('.faq-pergunta').forEach(pergunta => {
+      pergunta.addEventListener('click', () => {
+        const item = pergunta.parentElement;
+        const isOpen = item.classList.contains('open');
+        document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+        if (!isOpen) item.classList.add('open');
+      });
+    });
+  </script>
+</body>
+</html>
